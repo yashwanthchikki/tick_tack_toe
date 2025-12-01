@@ -1,0 +1,9 @@
+
+npm-debug.log
+dist
+**/dist
+node_modules
+**/node_modules
+.git
+.env
+database.sqlite
